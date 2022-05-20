@@ -1,0 +1,1 @@
+kaplego/chartmaker is under [Apache-2.0 license](https://github.com/kaplego/chartmaker/blob/master/LICENSE)
