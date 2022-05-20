@@ -1,0 +1,1 @@
+[Latest release](https://github.com/kaplego/chartmaker/releases/latest)
